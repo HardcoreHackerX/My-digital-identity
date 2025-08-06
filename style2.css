@@ -1,0 +1,39 @@
+body {
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1e1e2f;
+  line-height: 1.6;
+  padding: 40px;
+}
+
+h1 {
+  color: #2a2a72;
+  font-size: 32px;
+}
+
+h2 {
+  color: #3f3f96;
+  margin-top: 30px;
+}
+
+ul {
+  background: #fff;
+  padding: 15px 30px;
+  border-left: 5px solid #2a2a72;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  width: fit-content;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #1d70b8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
